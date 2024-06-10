@@ -6,6 +6,7 @@
 - [ ] labels in readme - mike 
 - [ ] setup script (search and replace package name) - mike
 - [ ] enforce branch protection rules - maarten
+- [ ] [wp-coding-standards](https://github.com/WordPress/WordPress-Coding-Standards?tab=readme-ov-file#using-a-custom-ruleset) 
 
 
 gh actions
