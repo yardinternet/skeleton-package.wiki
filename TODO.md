@@ -13,4 +13,5 @@ gh actions
 - [ ] run test - simon
 - [ ] format - simon
 - [ ] phpstan - simon
+- [ ] test code coverage - simon
 - [ ] lockfile diff composer en npm - maarten
