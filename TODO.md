@@ -5,6 +5,7 @@
 - [ ] use [laravel-package-tools](https://github.com/spatie/laravel-package-tools)
 - [ ] labels in readme
 - [ ] setup script (search and replace package name)
+- [ ] enforce branch protection rules
 
 
 gh actions
