@@ -1,14 +1,14 @@
-* move serviceprovider
-* phpstan
-* pestphp
-* php-cs-fixer
-* use [laravel-package-tools](https://github.com/spatie/laravel-package-tools)
-* labels in readme
-* setup script (search and replace package name)
+- [ ] move serviceprovider
+- [ ] phpstan
+- [ ] pestphp
+- [ ] php-cs-fixer
+- [ ] use [laravel-package-tools](https://github.com/spatie/laravel-package-tools)
+- [ ] labels in readme
+- [ ] setup script (search and replace package name)
 
 
 gh actions
-* run test
-* format
-* phpstan
-* lockfile diff composer en npm
+- [ ] run test
+- [ ] format
+- [ ] phpstan
+- [ ] lockfile diff composer en npm
