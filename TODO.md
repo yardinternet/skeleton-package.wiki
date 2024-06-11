@@ -16,5 +16,5 @@ gh actions
 - [ ] phpstan - simon
 - [ ] test code coverage - simon
 - [ ] Dependabot auto merge
-- [ ] lockfile diff composer en npm - maarten
+- [X] lockfile diff composer en npm - maarten
 - [ ] github actions combineren ivm overhead door checkout / composer install / etc 
