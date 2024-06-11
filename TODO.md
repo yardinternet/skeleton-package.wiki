@@ -1,19 +1,18 @@
 - [X] move serviceprovider - mike
-- [ ] phpstan - simon
-- [ ] pestphp - simon
+- [X] phpstan - simon
+- [X] pestphp - simon
 - [ ] [wp_mock](https://github.com/10up/wp_mockhttps://github.com/10up/wp_mock)
-- [ ] php-cs-fixer - simon
+- [X] php-cs-fixer - simon
 - [ ] use [laravel-package-tools](https://github.com/spatie/laravel-package-tools) - maarten
 - [ ] automatic PR labeler Github Action - mike 
 - [ ] setup script (search and replace package name) - mike
-- [ ] enforce branch protection rules - maarten
 - [ ] [wp-coding-standards](https://github.com/WordPress/WordPress-Coding-Standards?tab=readme-ov-file#using-a-custom-ruleset) 
 
 
 gh actions
-- [ ] run test - simon
-- [ ] format - simon
-- [ ] phpstan - simon
+- [X] run test - simon
+- [X] format - simon
+- [X] phpstan - simon
 - [ ] test code coverage - simon
 - [ ] Dependabot auto merge
 - [X] lockfile diff composer en npm - maarten
