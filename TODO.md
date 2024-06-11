@@ -17,3 +17,5 @@ gh actions
 - [ ] Dependabot auto merge
 - [X] lockfile diff composer en npm - maarten
 - [ ] github actions combineren ivm overhead door checkout / composer install / etc 
+- [ ] tests passed label
+- [ ] phpstan score label
