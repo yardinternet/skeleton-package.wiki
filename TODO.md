@@ -9,6 +9,7 @@
 - [ ] setup script (search and replace package name) - maarten
 - [ ] [wp-coding-standards](https://github.com/WordPress/WordPress-Coding-Standards?tab=readme-ov-file#using-a-custom-ruleset)
 - [ ] readme updaten
+- [X] Dependabot
 
 
 gh actions
@@ -16,8 +17,7 @@ gh actions
 - [X] format - simon
 - [X] phpstan - simon
 - [X] test code coverage - simon
-- [ ] Dependabot auto merge
 - [X] lockfile diff composer en npm - maarten
 - [ ] github actions combineren ivm overhead door checkout / composer install / etc 
-- [ ] tests passed label
-- [ ] phpstan score label
+- [X] tests passed label
+- [X] phpstan score label
