@@ -1,6 +1,7 @@
 - [X] move serviceprovider - mike
 - [X] phpstan - simon
 - [X] pestphp - simon
+- [ ] bladestan
 - [ ] [wp_mock](https://github.com/10up/wp_mockhttps://github.com/10up/wp_mock)
 - [X] php-cs-fixer - simon
 - [X] use [laravel-package-tools](https://github.com/spatie/laravel-package-tools) - maarten
