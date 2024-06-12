@@ -5,8 +5,9 @@
 - [X] php-cs-fixer - simon
 - [X] use [laravel-package-tools](https://github.com/spatie/laravel-package-tools) - maarten
 - [X] automatic PR labeler Github Action - mike 
-- [ ] setup script (search and replace package name) - mike
-- [ ] [wp-coding-standards](https://github.com/WordPress/WordPress-Coding-Standards?tab=readme-ov-file#using-a-custom-ruleset) 
+- [ ] setup script (search and replace package name) - maarten
+- [ ] [wp-coding-standards](https://github.com/WordPress/WordPress-Coding-Standards?tab=readme-ov-file#using-a-custom-ruleset)
+- [ ] readme updaten
 
 
 gh actions
