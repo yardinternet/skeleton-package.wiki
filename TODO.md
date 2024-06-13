@@ -1,15 +1,15 @@
 - [X] move serviceprovider - mike
 - [X] phpstan - simon
 - [X] pestphp - simon
-- [ ] bladestan
-- [ ] [wp_mock](https://github.com/10up/wp_mockhttps://github.com/10up/wp_mock)
+- [X] [wp_mock](https://github.com/10up/wp_mockhttps://github.com/10up/wp_mock)
 - [X] php-cs-fixer - simon
 - [X] use [laravel-package-tools](https://github.com/spatie/laravel-package-tools) - maarten
 - [X] automatic PR labeler Github Action - mike 
-- [ ] setup script (search and replace package name) - maarten
-- [ ] [wp-coding-standards](https://github.com/WordPress/WordPress-Coding-Standards?tab=readme-ov-file#using-a-custom-ruleset)
-- [ ] readme updaten
+- [X] setup script (search and replace package name) - maarten
+- [X] readme updaten
 - [X] Dependabot
+- [ ] bladestan
+- [ ] [wp-coding-standards](https://github.com/WordPress/WordPress-Coding-Standards?tab=readme-ov-file#using-a-custom-ruleset)
 
 
 gh actions
@@ -18,6 +18,6 @@ gh actions
 - [X] phpstan - simon
 - [X] test code coverage - simon
 - [X] lockfile diff composer en npm - maarten
-- [ ] github actions combineren ivm overhead door checkout / composer install / etc 
 - [X] tests passed label
 - [X] phpstan score label
+- [ ] github actions combineren ivm overhead door checkout / composer install / etc 
