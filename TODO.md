@@ -8,7 +8,7 @@
 - [X] setup script (search and replace package name) - maarten
 - [X] readme updaten
 - [X] Dependabot
-- [ ] bladestan https://github.com/shufo/blade-formatter
+- [ ] bladestan OR https://github.com/shufo/blade-formatter
 - [ ] [wp-coding-standards](https://github.com/WordPress/WordPress-Coding-Standards?tab=readme-ov-file#using-a-custom-ruleset)
 - [ ] Cypress end-to-end testing
 
