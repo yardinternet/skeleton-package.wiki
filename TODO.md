@@ -11,6 +11,7 @@
 - [ ] bladestan OR https://github.com/shufo/blade-formatter
 - [ ] [wp-coding-standards](https://github.com/WordPress/WordPress-Coding-Standards?tab=readme-ov-file#using-a-custom-ruleset)
 - [ ] Cypress end-to-end testing
+- [ ] markdown linter
 
 
 gh actions
