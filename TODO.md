@@ -10,6 +10,7 @@
 - [X] Dependabot
 - [ ] bladestan
 - [ ] [wp-coding-standards](https://github.com/WordPress/WordPress-Coding-Standards?tab=readme-ov-file#using-a-custom-ruleset)
+- [ ] Cypress end-to-end testing
 
 
 gh actions
