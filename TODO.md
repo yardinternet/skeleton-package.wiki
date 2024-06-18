@@ -20,4 +20,5 @@ gh actions
 - [X] lockfile diff composer en npm - maarten
 - [X] tests passed label
 - [X] phpstan score label
+- [ ] automated release (when version changed)
 - [ ] github actions combineren ivm overhead door checkout / composer install / etc 
