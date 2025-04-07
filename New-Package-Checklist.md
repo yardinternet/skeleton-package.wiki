@@ -1,4 +1,4 @@
-New package checklist:
+Complete all the steps when creating a new package in the Yardinternet organization:
 
 - [ ] Settings -> General -> Pull Requests -> uncheck Allow merge commits
 - [ ] Settings -> General -> Pull Requests -> Automatically delete head branches 
